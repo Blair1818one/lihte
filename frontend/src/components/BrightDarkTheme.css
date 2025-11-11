@@ -1,0 +1,168 @@
+/* BRIGHT DARK THEME - Main Background Colors */
+:root {
+  --primary-dark-gray: #2d2d2d;
+  --secondary-dark-gray: #3a3a3a;
+  --accent-dark-gray: #4a4a4a;
+  --bright-accent-blue: #00bcd4;
+  --bright-accent-green: #4caf50;
+  --bright-accent-orange: #ff9800;
+  --text-primary: #ffffff;
+  --text-secondary: #b0b0b0;
+  --border-bright: #5a5a5a;
+  --shadow-bright: rgba(0, 188, 212, 0.3);
+}
+
+/* Enhanced Bright Dark Background */
+.bright-dark-app {
+  background: linear-gradient(135deg, var(--primary-dark-gray) 0%, var(--secondary-dark-gray) 100%);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* Bright Navigation Bar */
+.bright-dark-nav {
+  background: linear-gradient(90deg, var(--secondary-dark-gray) 0%, var(--accent-dark-gray) 100%);
+  border-bottom: 2px solid var(--bright-accent-blue);
+  box-shadow: 0 4px 20px var(--shadow-bright);
+}
+
+.bright-dark-nav .nav-brand h2 {
+  color: var(--bright-accent-blue);
+  text-shadow: 0 0 10px var(--shadow-bright);
+  font-weight: 700;
+}
+
+.bright-dark-nav .nav-menu li button {
+  color: var(--text-secondary);
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.bright-dark-nav .nav-menu li button:hover {
+  color: var(--bright-accent-blue);
+  background: rgba(0, 188, 212, 0.1);
+  text-shadow: 0 0 5px var(--shadow-bright);
+}
+
+.bright-dark-nav .nav-menu li button.active {
+  color: var(--bright-accent-blue);
+  border-bottom-color: var(--bright-accent-blue);
+  background: rgba(0, 188, 212, 0.2);
+  text-shadow: 0 0 10px var(--shadow-bright);
+}
+
+/* Bright Content Areas */
+.bright-dark-content {
+  background: linear-gradient(135deg, var(--primary-dark-gray) 0%, #353535 100%);
+  border-top: 1px solid var(--border-bright);
+}
+
+/* Enhanced Cards with Bright Accents */
+.bright-dark-card {
+  background: linear-gradient(135deg, var(--secondary-dark-gray) 0%, var(--accent-dark-gray) 100%);
+  border: 2px solid var(--border-bright);
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4), 0 0 20px var(--shadow-bright);
+  transition: all 0.3s ease;
+}
+
+.bright-dark-card:hover {
+  border-color: var(--bright-accent-blue);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5), 0 0 30px var(--shadow-bright);
+  transform: translateY(-2px);
+}
+
+/* Bright Form Elements */
+.bright-dark-input {
+  background: var(--accent-dark-gray);
+  border: 2px solid var(--border-bright);
+  color: var(--text-primary);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.bright-dark-input:focus {
+  border-color: var(--bright-accent-blue);
+  box-shadow: 0 0 15px var(--shadow-bright);
+  background: var(--secondary-dark-gray);
+}
+
+/* Bright Buttons */
+.bright-dark-btn {
+  background: linear-gradient(45deg, var(--bright-accent-blue), #00acc1);
+  border: 2px solid var(--bright-accent-blue);
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px var(--shadow-bright);
+  transition: all 0.3s ease;
+}
+
+.bright-dark-btn:hover {
+  background: linear-gradient(45deg, #00acc1, var(--bright-accent-blue));
+  box-shadow: 0 6px 20px var(--shadow-bright);
+  transform: translateY(-1px);
+}
+
+/* Bright Tables */
+.bright-dark-table {
+  background: var(--secondary-dark-gray);
+  border: 2px solid var(--border-bright);
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.bright-dark-table th {
+  background: linear-gradient(90deg, var(--accent-dark-gray) 0%, var(--border-bright) 100%);
+  color: var(--bright-accent-blue);
+  font-weight: 700;
+  text-shadow: 0 0 5px var(--shadow-bright);
+}
+
+.bright-dark-table td {
+  border-bottom: 1px solid var(--border-bright);
+  color: var(--text-primary);
+}
+
+.bright-dark-table tr:hover {
+  background: rgba(0, 188, 212, 0.1);
+}
+
+/* Bright Headers */
+.bright-dark-header {
+  color: var(--bright-accent-blue);
+  text-shadow: 0 0 10px var(--shadow-bright);
+  font-weight: 700;
+  border-bottom: 2px solid var(--bright-accent-blue);
+}
+
+/* Enhanced Text Colors */
+.bright-dark-text-primary {
+  color: var(--text-primary);
+}
+
+.bright-dark-text-secondary {
+  color: var(--text-secondary);
+}
+
+.bright-dark-text-accent {
+  color: var(--bright-accent-blue);
+  text-shadow: 0 0 5px var(--shadow-bright);
+}
+
+/* Glowing Effects */
+.bright-dark-glow {
+  box-shadow: 0 0 20px var(--shadow-bright);
+}
+
+.bright-dark-glow-intense {
+  box-shadow: 0 0 30px var(--shadow-bright), 0 0 40px var(--shadow-bright);
+}
+
+/* Gradient Overlays */
+.bright-dark-gradient-overlay {
+  background: linear-gradient(135deg, 
+    rgba(0, 188, 212, 0.1) 0%, 
+    rgba(0, 0, 0, 0.2) 50%, 
+    rgba(76, 175, 80, 0.1) 100%);
+}

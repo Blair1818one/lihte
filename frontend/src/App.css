@@ -1,0 +1,315 @@
+/* BRIGHT DARK THEME - Import new theme */
+@import './components/BrightDarkTheme.css';
+
+/* Full-screen app container - User-specified background color */
+.App {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: rgb(181, 226, 38);
+  color: #ffffff;
+  overflow: hidden;
+  border-top: 1px solid #5a5a5a;
+}
+
+/* Navigation - Bright Dark Theme */
+.navbar {
+  width: 100vw;
+  background: linear-gradient(90deg, #3a3a3a 0%, #4a4a4a 100%);
+  padding: 0;
+  border-bottom: 2px solid #00bcd4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  min-height: 64px;
+  box-shadow: 0 4px 20px rgba(0, 188, 212, 0.3);
+  z-index: 1000;
+}
+
+.nav-brand {
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.nav-brand h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #00bcd4;
+  margin: 0;
+  letter-spacing: 0.02em;
+  text-shadow: 0 0 10px rgba(0, 188, 212, 0.5);
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.nav-menu li button {
+  height: 100%;
+  padding: 0 24px;
+  background: transparent;
+  color: #b0b0b0;
+  border: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+
+.nav-menu li button:hover {
+  background: rgba(0, 188, 212, 0.1);
+  color: #00bcd4;
+  text-shadow: 0 0 5px rgba(0, 188, 212, 0.5);
+}
+
+.nav-menu li button.active {
+  background: rgba(0, 188, 212, 0.2);
+  color: #00bcd4;
+  border-bottom-color: #00bcd4;
+  text-shadow: 0 0 10px rgba(0, 188, 212, 0.5);
+}
+
+/* Main content area - User-specified background color */
+.main-content {
+  flex: 1;
+  width: 100vw;
+  height: calc(100vh - 64px);
+  overflow: auto;
+  background: rgb(181, 226, 38);
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid #5a5a5a;
+}
+
+/* Section backgrounds - User-specified background color */
+.dashboard, .procurement, .sales, .stock, .analytics {
+  width: 100vw;
+  min-height: 100%;
+  padding: 24px;
+  margin: 0;
+  background: rgb(181, 226, 38);
+  color: #ffffff;
+}
+
+/* Remove max-width from all containers */
+.dashboard-header, .analytics-header, .procurement-header, .sales-header, .stock-header {
+  width: 100%;
+  padding: 24px 0;
+  margin: 0 0 24px 0;
+  border-bottom: 1px solid #333;
+}
+
+/* Grid containers stretch full width */
+.dashboard-grid, .analytics-grid, .kpi-grid, .business-stats, .quick-actions {
+  width: 100%;
+  display: grid;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Bright Dark Theme Cards */
+.dashboard-card, .analytics-card, .kpi-card, .stat-card {
+  background: linear-gradient(135deg, #3a3a3a 0%, #4a4a4a 100%);
+  border: 2px solid #5a5a5a;
+  padding: 24px;
+  margin: 0;
+  width: 100%;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4), 0 0 20px rgba(0, 188, 212, 0.3);
+  transition: all 0.3s ease;
+  border-radius: 15px;
+}
+
+.dashboard-card:hover, .analytics-card:hover, .kpi-card:hover, .stat-card:hover {
+  background: linear-gradient(135deg, #4a4a4a 0%, #5a5a5a 100%);
+  border-color: #00bcd4;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 188, 212, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Tables stretch full width */
+table {
+  width: 100%;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  margin: 0;
+}
+
+th, td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #333;
+  color: #ffffff;
+}
+
+th {
+  background: #252525;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.1em;
+}
+
+/* Form elements - Material Design */
+input, textarea, select {
+  background: #1e1e1e;
+  border: 1px solid #333;
+  color: #ffffff;
+  padding: 16px;
+  font-size: 1rem;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #1976d2;
+  background: #252525;
+  outline: none;
+}
+
+/* Buttons - Material Design */
+button {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 16px 24px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+button:hover {
+  background: #1565c0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+button:active {
+  box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Secondary buttons */
+button.secondary {
+  background: transparent;
+  color: #1976d2;
+  border: 1px solid #1976d2;
+}
+
+button.secondary:hover {
+  background: rgba(25, 118, 210, 0.1);
+}
+
+/* Action buttons */
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Remove all rounded corners globally */
+* {
+  border-radius: 0 !important;
+}
+
+/* Typography - Material Design */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0 0 16px 0;
+  color: #ffffff;
+}
+
+h1 { font-size: 2.125rem; font-weight: 300; }
+h2 { font-size: 1.5rem; font-weight: 400; }
+h3 { font-size: 1.25rem; font-weight: 500; }
+
+p {
+  margin: 0 0 16px 0;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.6;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 0;
+  }
+  
+  .nav-menu {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  
+  .nav-menu li {
+    flex: 1;
+    min-width: 120px;
+  }
+  
+  .nav-menu li button {
+    width: 100%;
+    padding: 16px 12px;
+    border-bottom: none;
+    border-right: 3px solid transparent;
+  }
+  
+  .nav-menu li button.active {
+    border-right-color: #1976d2;
+  }
+  
+  .main-content {
+    height: calc(100vh - 128px);
+  }
+  
+  .dashboard, .procurement, .sales, .stock, .analytics {
+    padding: 16px;
+  }
+  
+  .dashboard-grid, .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+}
